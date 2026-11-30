@@ -1,3 +1,6 @@
+DRAFT — STUDENT RESEARCH PROPOSAL (NOT APPROVED FOR IMPLEMENTATION)
+This document records proposed attendance rules and security controls for review. It does not supersede the existing policy/DIGITAL ATTENDANCE SYSTEM.txt document. Any policy adoption, security architecture changes, disciplinary rules or retention requirements require separate approval and validation.
+
 Attendance Register Policy & Procedures
 1. Purpose
 1.1 This Policy establishes the rules and procedures governing the recording of student attendance through the QR‑based digital register system.
